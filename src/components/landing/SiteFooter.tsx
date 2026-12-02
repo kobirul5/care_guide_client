@@ -50,11 +50,11 @@ export default function SiteFooter() {
           </div>
           <div className="mt-3 flex gap-1.5">
             {socials.map(([label, icon]) => (
-              <Link key={label} href="#contact" aria-label={label} className="grid size-6 place-items-center rounded bg-white/25 text-[11px] font-semibold text-white transition hover:bg-[#ff4b1f]">
+              <Link key={label} href="/coming-soon" aria-label={label} className="grid size-6 place-items-center rounded bg-white/25 text-[11px] font-semibold text-white transition hover:bg-[#ff4b1f]">
                 {icon}
               </Link>
             ))}
-            <Link href="mailto:hello@careguidebd.com" aria-label="Email Care Guide" className="grid size-6 place-items-center rounded bg-white/25 text-white transition hover:bg-[#ff4b1f]"><Mail size={12} /></Link>
+            <Link href="/coming-soon" aria-label="Email Care Guide" className="grid size-6 place-items-center rounded bg-white/25 text-white transition hover:bg-[#ff4b1f]"><Mail size={12} /></Link>
           </div>
         </div>
 
@@ -72,7 +72,7 @@ export default function SiteFooter() {
         <div className="lg:border-l lg:border-white/10 lg:pl-5">
           <h3 className="text-[10px] font-semibold uppercase tracking-wide text-white">Get in Touch</h3>
           <p className="mt-2.5 max-w-[230px] text-[10px] leading-[1.45] text-white/65">Have questions or need a quote? We’re here to help.</p>
-          <form action="mailto:hello@careguidebd.com" className="mt-3 flex h-8 max-w-[260px] items-center rounded-full bg-white/20 p-1">
+          <form action="/coming-soon" className="mt-3 flex h-8 max-w-[260px] items-center rounded-full bg-white/20 p-1">
             <input type="email" required aria-label="Your email" placeholder="Enter your email" className="min-w-0 flex-1 bg-transparent px-2 text-[9px] text-white outline-none placeholder:text-white/70" />
             <button type="submit" className="inline-flex h-6 shrink-0 items-center gap-1 rounded-full bg-[#ff4b1f] px-2 text-[8px] font-semibold text-white transition hover:bg-[#e93b12]">Get A Quote <span className="grid size-4 place-items-center rounded-full bg-white text-[#ff4b1f]"><ArrowRight size={10} /></span></button>
           </form>

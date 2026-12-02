@@ -54,7 +54,7 @@ export default function CultureSection() {
             journey behind Care Guide.
           </p>
           <Link
-            href="#contact"
+            href="/coming-soon"
             className="mt-6 inline-flex items-center gap-3 rounded-full bg-[#ff4b1f] py-2 pl-5 pr-2 text-xs font-semibold text-white transition-transform duration-300 hover:scale-[1.03] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ff4b1f]"
           >
             Explore Our Journey

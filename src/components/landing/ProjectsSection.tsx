@@ -9,7 +9,7 @@ export default function ProjectsSection() {
       <div className="mx-auto max-w-6xl">
         <SectionHeading label="Project" title="Explore Our Work & Digital Solutions." light />
         <div className="grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
-          {projectItems.map((project) => <Link href="#contact" key={project.title} className="group">
+          {projectItems.map((project) => <Link href="/coming-soon" key={project.title} className="group">
             <div className="relative aspect-[1.35/1] overflow-hidden rounded-lg border border-white/15 bg-white/10 p-2.5 transition group-hover:border-[#ff4b1f]">
               <div className="size-full overflow-hidden rounded-md bg-[#e7e8ea]">
                 <img

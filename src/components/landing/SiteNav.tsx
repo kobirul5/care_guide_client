@@ -22,12 +22,12 @@ export default function SiteNav() {
         <div className="hidden items-center gap-6 lg:flex">
           {links.map(([label, href]) => <Link key={label} href={href} className="text-[11px] font-medium text-neutral-600 transition hover:text-[#ff4b1f]">{label}</Link>)}
         </div>
-        <Link href="#contact" className="hidden rounded-full bg-[#ff4b1f] px-5 py-2.5 text-[11px] font-semibold text-white transition hover:bg-[#e93b12] sm:inline-flex">Book a call <span className="ml-2">↗</span></Link>
+        <Link href="/coming-soon" className="hidden rounded-full bg-[#ff4b1f] px-5 py-2.5 text-[11px] font-semibold text-white transition hover:bg-[#e93b12] sm:inline-flex">Book a call <span className="ml-2">↗</span></Link>
         <button type="button" onClick={() => setOpen(!open)} aria-label={open ? "Close menu" : "Open menu"} className="grid size-9 place-items-center rounded-full bg-neutral-100 text-neutral-800 lg:hidden">{open ? <X size={17} /> : <Menu size={17} />}</button>
       </nav>
       {open && <div className="mx-auto mt-2 flex max-w-6xl flex-col gap-1 rounded-3xl border border-white/70 bg-white/95 p-4 shadow-xl backdrop-blur-xl lg:hidden">
         {links.map(([label, href]) => <Link onClick={() => setOpen(false)} key={label} href={href} className="rounded-xl px-4 py-3 text-sm text-neutral-700 hover:bg-neutral-50">{label}</Link>)}
-        <Link onClick={() => setOpen(false)} href="#contact" className="mt-1 rounded-xl bg-[#ff4b1f] px-4 py-3 text-center text-sm font-semibold text-white">Book a call</Link>
+        <Link onClick={() => setOpen(false)} href="/coming-soon" className="mt-1 rounded-xl bg-[#ff4b1f] px-4 py-3 text-center text-sm font-semibold text-white">Book a call</Link>
       </div>}
     </header>
   );

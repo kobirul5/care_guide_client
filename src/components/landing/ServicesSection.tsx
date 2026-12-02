@@ -9,7 +9,7 @@ import { photo, services } from "./content";
 function ServicesLink({ featured = false }: { featured?: boolean }) {
   return (
     <Link
-      href="#contact"
+      href="/coming-soon"
       className={`inline-flex w-fit items-center gap-2 rounded-full py-1.5 pl-4 pr-1.5 text-[10px] font-medium transition-colors ${
         featured
           ? "bg-[#ff4b1f] text-white hover:bg-[#e94118]"

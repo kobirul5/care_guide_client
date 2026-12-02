@@ -14,8 +14,8 @@ export default function HeroSection() {
           <h1 className="text-4xl font-semibold leading-[1.05] tracking-[-0.055em] text-[#141c30] sm:text-6xl md:text-[68px]">Back Office Support &amp;<br /><span className="text-[#ff4b1f]">Digital Technology</span><br />Partner in Bangladesh</h1>
           <p className="mx-auto mt-5 max-w-lg text-sm leading-6 text-neutral-500">Care Guide helps businesses grow with reliable back-office support, technology, AI automation, and digital solutions.</p>
           <div className="mt-7 flex flex-wrap items-center justify-center gap-3">
-            <Link href="#projects" className="inline-flex items-center gap-3 rounded-full bg-[#ff4b1f] py-2 pl-5 pr-2 text-xs font-semibold text-white transition hover:bg-[#e93b12]">Start a Project <span className="grid size-7 place-items-center rounded-full bg-white text-[#ff4b1f]"><ArrowUpRight size={15} /></span></Link>
-            <Link href="#projects" className="rounded-full border border-neutral-300 px-5 py-3 text-xs font-medium text-neutral-700 transition hover:border-neutral-700">View works</Link>
+            <Link href="/coming-soon" className="inline-flex items-center gap-3 rounded-full bg-[#ff4b1f] py-2 pl-5 pr-2 text-xs font-semibold text-white transition hover:bg-[#e93b12]">Start a Project <span className="grid size-7 place-items-center rounded-full bg-white text-[#ff4b1f]"><ArrowUpRight size={15} /></span></Link>
+            <Link href="/coming-soon" className="rounded-full border border-neutral-300 px-5 py-3 text-xs font-medium text-neutral-700 transition hover:border-neutral-700">View works</Link>
           </div>
         </div>
 

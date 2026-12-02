@@ -21,7 +21,7 @@ export default function FaqSection() {
     <div className="mx-auto mt-4 grid max-w-6xl gap-5 rounded-2xl bg-[#e6e7e9] p-5 sm:grid-cols-2 sm:items-center sm:px-7 sm:py-6">
       <div className="flex flex-col items-start justify-between gap-5 sm:min-h-[84px]">
         <div className="flex items-center gap-2.5"><span className="grid size-7 place-items-center rounded-md bg-white text-[#ff4b1f]"><MessageCircle size={14} /></span><p className="text-xs font-medium text-[#172033]">Still have questions?</p></div>
-        <Link href="#contact" className="inline-flex items-center gap-3 rounded-full bg-[#ff4b1f] py-2 pl-4 pr-2 text-[11px] font-semibold text-white">Talk To An Expert <span className="grid size-6 place-items-center rounded-full bg-white text-[#ff4b1f]"><ArrowUpRight size={13} /></span></Link>
+        <Link href="/coming-soon" className="inline-flex items-center gap-3 rounded-full bg-[#ff4b1f] py-2 pl-4 pr-2 text-[11px] font-semibold text-white">Talk To An Expert <span className="grid size-6 place-items-center rounded-full bg-white text-[#ff4b1f]"><ArrowUpRight size={13} /></span></Link>
       </div>
       <p className="max-w-sm text-xs leading-5 text-neutral-600 sm:justify-self-end">Can’t find the answer you’re looking for? Our team is here to help you find the right solution.</p>
     </div>
