@@ -75,6 +75,36 @@
     padding-right: clamp(0.75rem, 1.5vw, 1.25rem);
   }
 
+  .story-section {
+    min-height: 760px;
+  }
+
+  .story-collage {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    width: 100%;
+    max-width: 1440px;
+    margin-inline: auto;
+    pointer-events: none;
+  }
+
+  .story-photo {
+    position: absolute;
+    overflow: hidden;
+  }
+
+  .story-photo-1 { left: 3%; top: 4%; width: 11%; height: 23%; }
+  .story-photo-2 { left: 15%; top: 14%; width: 10%; height: 18%; }
+  .story-photo-3 { left: 26%; top: 3%; width: 13%; height: 20%; }
+  .story-photo-4 { left: 40%; top: 4%; width: 9%; height: 19%; }
+  .story-photo-5 { left: 51%; top: 3%; width: 12%; height: 19%; }
+  .story-photo-6 { left: 64%; top: 14%; width: 10%; height: 19%; }
+  .story-photo-7 { left: 75%; top: 4%; width: 12%; height: 23%; }
+  .story-photo-8 { left: 88%; top: 13%; width: 9%; height: 18%; }
+  .story-photo-9 { left: 3%; top: 43%; width: 12%; height: 23%; }
+  .story-photo-10 { right: 3%; top: 43%; width: 12%; height: 24%; }
+
   @keyframes team-marquee-left {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
@@ -97,6 +127,37 @@
     }
 
     .testimonials-group[aria-hidden="true"] {
+      display: none;
+    }
+  }
+
+  @media (max-width: 767px) {
+    .story-section {
+      min-height: 700px;
+    }
+
+    .story-photo-2,
+    .story-photo-4,
+    .story-photo-6,
+    .story-photo-8 {
+      display: none;
+    }
+
+    .story-photo-1 { left: 3%; top: 3%; width: 19%; height: 92px; }
+    .story-photo-3 { left: 27%; top: 8%; width: 19%; height: 78px; }
+    .story-photo-5 { left: 52%; top: 3%; width: 19%; height: 88px; }
+    .story-photo-7 { left: 77%; top: 9%; width: 19%; height: 76px; }
+    .story-photo-9 { left: 5%; top: auto; bottom: 3%; width: 23%; height: 96px; }
+    .story-photo-10 { right: 5%; top: auto; bottom: 3%; width: 23%; height: 96px; }
+  }
+
+  @media (min-width: 768px) and (max-width: 1023px) {
+    .story-section {
+      min-height: 720px;
+    }
+
+    .story-photo-2,
+    .story-photo-6 {
       display: none;
     }
   }
