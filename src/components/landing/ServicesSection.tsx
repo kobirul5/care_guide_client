@@ -1,19 +1,144 @@
+"use client";
+
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import SectionHeading from "./SectionHeading";
+import { useEffect, useRef, useState } from "react";
 import { photo, services } from "./content";
 
-export default function ServicesSection() {
+function ServicesLink({ featured = false }: { featured?: boolean }) {
   return (
-    <section id="services" className="bg-white px-4 py-20 sm:px-8 sm:py-28">
+    <Link
+      href="#contact"
+      className={`inline-flex w-fit items-center gap-2 rounded-full py-1.5 pl-4 pr-1.5 text-[10px] font-medium transition-colors ${
+        featured
+          ? "bg-[#ff4b1f] text-white hover:bg-[#e94118]"
+          : "bg-neutral-100 text-neutral-600 hover:bg-neutral-200"
+      }`}
+    >
+      View All Services
+      <span className="grid size-6 place-items-center rounded-full bg-white text-[#ff4b1f]">
+        <ArrowUpRight size={13} />
+      </span>
+    </Link>
+  );
+}
+
+export default function ServicesSection() {
+  const sectionRef = useRef<HTMLElement>(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useEffect(() => {
+    let frame = 0;
+
+    const updateActiveCard = () => {
+      cancelAnimationFrame(frame);
+      frame = requestAnimationFrame(() => {
+        const cards = sectionRef.current?.querySelectorAll<HTMLElement>(".service-card");
+        if (!cards) return;
+
+        let nextActiveIndex = 0;
+        cards.forEach((card, index) => {
+          const stickyTop = Number.parseFloat(getComputedStyle(card).top);
+          if (card.getBoundingClientRect().top <= stickyTop + 1) {
+            nextActiveIndex = index;
+          }
+        });
+
+        setActiveIndex((current) =>
+          current === nextActiveIndex ? current : nextActiveIndex,
+        );
+      });
+    };
+
+    updateActiveCard();
+    window.addEventListener("scroll", updateActiveCard, { passive: true });
+    window.addEventListener("resize", updateActiveCard);
+
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener("scroll", updateActiveCard);
+      window.removeEventListener("resize", updateActiveCard);
+    };
+  }, []);
+
+  return (
+    <section
+      id="services"
+      aria-labelledby="services-heading"
+      className="services-section bg-white px-4 py-16 sm:px-8 sm:py-20 lg:py-24"
+      ref={sectionRef}
+    >
       <div className="mx-auto max-w-6xl">
-        <SectionHeading label="Service" title="Back Office Support & Digital Technology Under One Team" description="At Care Guide, we help businesses streamline operations, boost productivity, and grow through a full range of digital, creative, and support services — delivered with care." />
-        <div className="space-y-4">
-          {services.map((service, index) => <article key={service.number} className={`grid gap-5 rounded-xl border p-3 sm:grid-cols-[minmax(180px, .85fr)_1.3fr_auto] sm:items-center sm:gap-7 sm:p-4 ${index === 0 ? "border-[#ffb59f] bg-[#ffc2b1]" : "border-neutral-200 bg-white"}`}>
-            <img src={photo(service.image, 700)} alt="" className="h-48 w-full rounded-lg object-cover sm:h-40" />
-            <div className="py-1"><h3 className="max-w-xs text-lg font-semibold leading-tight tracking-tight text-[#172033]">{service.title}</h3><p className="mt-2 max-w-md text-xs leading-5 text-neutral-600">{service.description}</p><Link href="#contact" className={`mt-3 inline-flex items-center gap-2 rounded-full py-2 pl-4 pr-2 text-[11px] font-semibold ${index === 0 ? "bg-[#ff4b1f] text-white" : "bg-neutral-100 text-neutral-600"}`}>View All Services <span className="grid size-6 place-items-center rounded-full bg-white/80 text-[#ff4b1f]"><ArrowUpRight size={13} /></span></Link><div className="mt-4 flex flex-wrap gap-2">{service.tags.map((tag) => <span className="rounded-full border border-neutral-400/40 px-2.5 py-1 text-[9px] text-neutral-600" key={tag}>{tag}</span>)}</div></div>
-            <span className={`hidden pr-2 text-5xl font-semibold tracking-tight sm:block ${index === 0 ? "text-[#ff4b1f]/30" : "text-neutral-200"}`}>{service.number}</span>
-          </article>)}
+        <div className="services-heading">
+          <div>
+            <p className="mb-2 flex items-center gap-2 text-[10px] font-medium text-neutral-500">
+              <span className="size-1.5 rounded-full bg-[#ff4b1f]" />
+              Service
+            </p>
+            <h2
+              id="services-heading"
+              className="max-w-2xl text-3xl font-semibold leading-[1.05] tracking-[-.045em] text-[#172033] sm:text-4xl"
+            >
+              Back Office Support &amp; Digital
+              <br className="hidden sm:block" /> Technology Capabilities
+              <br className="hidden sm:block" /> Under One Team
+            </h2>
+          </div>
+          <div className="services-intro">
+            <p className="text-[11px] leading-[1.55] text-neutral-500 sm:text-xs">
+              At Care Guide, we help businesses streamline operations,
+              boost productivity, and grow through a full range of digital,
+              creative, and support services — all delivered with speed, care,
+              and precision.
+            </p>
+            <ServicesLink featured />
+          </div>
+        </div>
+
+        <div className="services-stack">
+          {services.map((service, index) => (
+            <article
+              key={service.number}
+              className={`service-card service-card-${index + 1} ${
+                index === activeIndex ? "service-card-active" : ""
+              }`}
+              aria-labelledby={`service-title-${service.number}`}
+            >
+              <div className="service-card-image">
+                <Image
+                  src={photo(service.image, 700)}
+                  alt=""
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 36vw, 320px"
+                  unoptimized
+                  className="rounded-md object-cover"
+                />
+              </div>
+              <div className="service-card-content">
+                <h3
+                  id={`service-title-${service.number}`}
+                  className="max-w-xs text-sm font-semibold leading-[1.15] tracking-tight text-[#172033] sm:text-base"
+                >
+                  {service.title}
+                </h3>
+                <p className="mt-2 max-w-sm text-[10px] leading-[1.5] text-neutral-600 sm:text-xs">
+                  {service.description}
+                </p>
+                <ServicesLink featured={index === activeIndex} />
+                <div className="service-tags">
+                  {service.tags.map((tag) => (
+                    <span className="service-tag" key={tag}>
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+              </div>
+              <span className="service-card-number" aria-hidden="true">
+                {service.number}
+              </span>
+            </article>
+          ))}
         </div>
       </div>
     </section>
