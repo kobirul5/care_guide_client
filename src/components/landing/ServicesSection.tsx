@@ -34,7 +34,8 @@ export default function ServicesSection() {
     const updateActiveCard = () => {
       cancelAnimationFrame(frame);
       frame = requestAnimationFrame(() => {
-        const cards = sectionRef.current?.querySelectorAll<HTMLElement>(".service-card");
+        const cards =
+          sectionRef.current?.querySelectorAll<HTMLElement>(".service-card");
         if (!cards) return;
 
         let nextActiveIndex = 0;
@@ -89,10 +90,10 @@ export default function ServicesSection() {
           </div>
           <div className="services-intro">
             <p className="text-[11px] leading-[1.55] text-neutral-500 sm:text-xs">
-              At Care Guide, we help businesses streamline operations,
-              boost productivity, and grow through a full range of digital,
-              creative, and support services — all delivered with speed, care,
-              and precision.
+              At Care Guide, we help businesses streamline operations, boost
+              productivity, and grow through a full range of digital, creative,
+              and support services — all delivered with speed, care, and
+              precision.
             </p>
             <ServicesLink featured />
           </div>

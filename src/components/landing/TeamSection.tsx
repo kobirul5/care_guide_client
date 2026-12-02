@@ -4,7 +4,11 @@ import { photo } from "./content";
 
 const people = [
   ["photo-1531123897727-8f129e1688ce", "Amina Rahman", "Operations Advisor"],
-  ["photo-1580489944761-15a19d654956", "Nusrat Shova", "Founder & Principal Advisor"],
+  [
+    "photo-1580489944761-15a19d654956",
+    "Nusrat Shova",
+    "Founder & Principal Advisor",
+  ],
   ["photo-1500648767791-00dcc994a43e", "Daniel Carter", "Technology Advisor"],
   ["photo-1506794778202-cad84cf45f1d", "Farhan Ahmed", "Growth Advisor"],
 ];
@@ -36,8 +40,12 @@ function TeamCard({
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#ff4b1f] via-[#ff4b1f]/75 to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-focus-within:opacity-100 group-focus:opacity-100" />
       <div className="pointer-events-none absolute inset-x-0 bottom-0 flex translate-y-2 items-end justify-between gap-2 p-4 text-white opacity-0 transition-[transform,opacity] duration-300 group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:translate-y-0 group-focus-within:opacity-100 group-focus:translate-y-0 group-focus:opacity-100 sm:p-5">
         <div className="min-w-0">
-          <h3 className="truncate text-sm font-semibold sm:text-base">{name}</h3>
-          <p className="mt-1 truncate text-[10px] text-white/80 sm:text-xs">{role}</p>
+          <h3 className="truncate text-sm font-semibold sm:text-base">
+            {name}
+          </h3>
+          <p className="mt-1 truncate text-[10px] text-white/80 sm:text-xs">
+            {role}
+          </p>
         </div>
       </div>
       <div
@@ -62,13 +70,13 @@ function TeamCarousel() {
     <div className="team-marquee" aria-label="Our team">
       <div className="team-track">
         {[0, 1].map((copy) => (
-          <div
-            className="team-card-group"
-            key={copy}
-            aria-hidden={copy === 1}
-          >
+          <div className="team-card-group" key={copy} aria-hidden={copy === 1}>
             {people.map((person) => (
-              <TeamCard key={person[1]} person={person} duplicate={copy === 1} />
+              <TeamCard
+                key={person[1]}
+                person={person}
+                duplicate={copy === 1}
+              />
             ))}
           </div>
         ))}

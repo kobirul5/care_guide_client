@@ -2,17 +2,29 @@ import Image from "next/image";
 import { photo } from "./content";
 
 const steps = [
-  ["01", "Understand Your Needs", "We take time to understand your business goals, challenges, and requirements before recommending the right solutions."],
-  ["02", "Build the Right Approach", "We bring together skilled professionals, efficient processes, and the right technology to support your business."],
-  ["03", "Deliver with Consistency", "We focus on reliable execution, clear communication, and continuous improvements as your business grows."],
-  ["04", "Grow Through Partnership", "We build lasting business relationships through dependable support, adaptable solutions, and a shared commitment to long-term growth."],
+  [
+    "01",
+    "Understand Your Needs",
+    "We take time to understand your business goals, challenges, and requirements before recommending the right solutions.",
+  ],
+  [
+    "02",
+    "Build the Right Approach",
+    "We bring together skilled professionals, efficient processes, and the right technology to support your business.",
+  ],
+  [
+    "03",
+    "Deliver with Consistency",
+    "We focus on reliable execution, clear communication, and continuous improvements as your business grows.",
+  ],
+  [
+    "04",
+    "Grow Through Partnership",
+    "We build lasting business relationships through dependable support, adaptable solutions, and a shared commitment to long-term growth.",
+  ],
 ];
 
-function StepContent({
-  step,
-}: {
-  step: (typeof steps)[number];
-}) {
+function StepContent({ step }: { step: (typeof steps)[number] }) {
   const [number, title, description] = step;
 
   return (
