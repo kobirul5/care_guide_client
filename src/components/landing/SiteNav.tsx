@@ -6,8 +6,8 @@ import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
 const links = [
-  ["Home", "#home"], ["About Us", "#about"], ["Services", "#services"],
-  ["Our Team", "#team"], ["Blog", "#journal"], ["Contact", "#contact"],
+  ["Home", "/#home"], ["About Us", "/#about"], ["Services", "/#services"],
+  ["Our Team", "/#team"], ["Blog", "/#journal"], ["Contact", "/#contact"],
 ];
 
 export default function SiteNav() {
@@ -15,8 +15,8 @@ export default function SiteNav() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-8 sm:pt-6">
       <nav className="mx-auto flex max-w-6xl items-center justify-between rounded-full border border-white/70 bg-white/90 px-4 py-2.5 shadow-[0_12px_40px_rgba(20,28,42,.06)] backdrop-blur-xl sm:px-6">
-        <Link href="#home" className="flex items-center gap-2 font-semibold tracking-tight text-[#172033]">
-          <Image src="/logo/logo.png" alt="" width={36} height={36} className="size-8 object-contain" />
+        <Link href="/#home" aria-label="Care Guide home" className="flex items-center gap-2 font-semibold tracking-tight text-[#172033]">
+          <Image src="/logo/logo.png" alt="Care Guide" width={36} height={36} className="size-8 object-contain" />
           <span className="text-sm">Care Guide</span>
         </Link>
         <div className="hidden items-center gap-6 lg:flex">

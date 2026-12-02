@@ -7,7 +7,7 @@ export default function ReturnHomeLink() {
         href="/"
         className="inline-flex items-center gap-1.5 text-xs text-neutral-500 transition-colors hover:text-white"
       >
-        <span>← Return to Black Design Studio</span>
+        <span>← Return to Care Guide</span>
       </Link>
     </div>
   );

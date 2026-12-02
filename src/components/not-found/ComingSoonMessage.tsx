@@ -7,7 +7,7 @@ export default function ComingSoonMessage() {
         </h1>
       </div>
       <p className="mt-6 max-w-md text-xs leading-relaxed text-neutral-400 sm:mt-8 sm:max-w-lg sm:text-sm md:text-[13px] md:leading-6">
-        Customize this page with your own branding, launch message, and countdown to create a professional pre-launch experience.
+        Care Guide is preparing a better way to support your business. Get in touch soon to discover what we are building.
       </p>
     </>
   );

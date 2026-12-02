@@ -43,7 +43,7 @@ export default function Navbar() {
           <Link href="/#hero" className="flex items-center group">
             <Image
               src="/logo/logo.png"
-              alt="Poller Logo"
+              alt="Care Guide"
               width={116}
               height={42}
               priority
@@ -89,7 +89,7 @@ export default function Navbar() {
             <div className="flex items-center justify-between pb-3 mb-2 border-b border-white/10 px-2">
               <Image
                 src="/logo/logo.png"
-                alt="Poller Logo"
+                alt="Care Guide"
                 width={100}
                 height={36}
                 className="h-6 w-auto object-contain"
