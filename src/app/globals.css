@@ -241,7 +241,8 @@
 
   .approach-reel {
     position: relative;
-    width: min(calc(100% - 20px), 1200px);
+    width: 100%;
+    max-width: 72rem;
     aspect-ratio: 5 / 3;
     margin: 0 auto;
     overflow: hidden;

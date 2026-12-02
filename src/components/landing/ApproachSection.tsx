@@ -36,7 +36,7 @@ export default function ApproachSection() {
       aria-labelledby="approach-heading"
       className="approach-section bg-[#e6e7e9] px-4 pt-10 pb-10 sm:px-8 sm:pt-10 sm:pb-12"
     >
-      <div className="approach-editorial mx-auto max-w-6xl px-2.5">
+      <div className="approach-editorial mx-auto max-w-6xl">
         <div className="approach-column approach-column-1">
           <div className="approach-title">
             <p className="mb-2 flex items-center gap-2 text-[10px] font-medium text-neutral-500">

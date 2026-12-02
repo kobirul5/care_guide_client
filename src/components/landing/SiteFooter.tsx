@@ -32,7 +32,7 @@ const socials = [
 export default function SiteFooter() {
   return (
     <footer className="overflow-hidden bg-[#080d1d] pt-10 text-white sm:pt-12">
-      <div className="mx-auto grid max-w-6xl grid-cols-1 gap-8 px-5 pb-8 sm:grid-cols-2 sm:px-8 lg:grid-cols-[1.15fr_.8fr_.8fr_1.35fr] lg:gap-0 lg:px-12">
+      <div className="mx-auto grid w-full max-w-[calc(72rem+6rem)] grid-cols-1 gap-8 px-4 pb-8 sm:grid-cols-2 sm:px-8 lg:grid-cols-[1.15fr_.8fr_.8fr_1.35fr] lg:gap-0 lg:px-12">
         <div className="max-w-[220px] lg:pr-7">
           <Link href="#home" aria-label="Care Guide home" className="inline-flex">
             <Image src="/logo/logo.png" alt="Care Guide" width={28} height={28} className="size-7 object-contain" />
@@ -80,7 +80,7 @@ export default function SiteFooter() {
         </div>
       </div>
 
-      <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-12">
+      <div className="mx-auto w-full max-w-[calc(72rem+6rem)] px-4 sm:px-8 lg:px-12">
       <div className="landing-title relative h-[88px] w-full overflow-hidden sm:h-28 md:h-36" aria-label="Care Guide">
         <svg className="absolute inset-0 size-full" viewBox="0 0 1600 300" preserveAspectRatio="none" role="img" aria-labelledby="footer-wordmark-title">
           <title id="footer-wordmark-title">Care Guide</title>

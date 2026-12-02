@@ -37,7 +37,7 @@ export default function CultureSection() {
         ))}
       </div>
 
-      <div className="relative z-10 mx-auto flex min-h-[720px] max-w-6xl items-center justify-center px-5 py-20 text-center sm:min-h-[760px] sm:px-8">
+      <div className="relative z-10 mx-auto flex min-h-[720px] w-[calc(100%-2rem)] max-w-6xl items-center justify-center py-20 text-center sm:min-h-[760px] sm:w-[calc(100%-4rem)]">
         <div className="max-w-[590px]">
           <p className="mb-3 flex items-center justify-center gap-2 text-[10px] font-medium text-neutral-500 sm:text-xs">
             <span className="size-1.5 rounded-full bg-[#ff4b1f]" />

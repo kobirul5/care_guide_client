@@ -84,7 +84,7 @@ export default function TeamSection() {
       aria-labelledby="team-heading"
       className="overflow-hidden bg-[#050b1d] py-16 sm:py-20 lg:py-24"
     >
-      <div className="mx-auto mb-10 grid max-w-6xl grid-cols-1 gap-5 px-4 sm:mb-12 sm:px-8 md:grid-cols-[1fr_auto] md:items-end md:gap-10 lg:mb-14">
+      <div className="mx-auto mb-10 grid w-[calc(100%-2rem)] max-w-6xl grid-cols-1 gap-5 sm:mb-12 sm:w-[calc(100%-4rem)] md:grid-cols-[1fr_auto] md:items-end md:gap-10 lg:mb-14">
         <div>
           <p className="mb-3 flex items-center gap-2 text-[10px] font-medium text-neutral-400">
             <span className="size-1.5 rounded-full bg-[#ff4b1f]" />
