@@ -16,12 +16,12 @@ export const services = [
 ];
 
 export const journalItems = [
-  { title: "Essential principles for effective UX design", category: "Design", image: "photo-1521737711867-e3b97375f902" },
-  { title: "What space is vital in design aesthetics?", category: "Ideas", image: "photo-1494438639946-1ebd1d20bf85" },
-  { title: "Color theory is key for impactful design", category: "Creative", image: "photo-1490750967868-88aa4486c946" },
-  { title: "A thoughtful approach to digital growth", category: "Business", image: "photo-1556761175-b413da4baf72" },
-  { title: "Small details make a big difference", category: "Design", image: "photo-1497366216548-37526070297c" },
-  { title: "Building better teams for a better future", category: "People", image: "photo-1522071820081-009f0129c71c" },
+  { title: "Essential principles for effective UX design", description: "One fundamental organizational principle that everyone should embrace is clarity in communication.", image: "photo-1521737711867-e3b97375f902" },
+  { title: "What space is vital in design aesthetics?", description: "Thoughtful use of space gives every idea room to feel clear, useful, and balanced.", image: "photo-1494438639946-1ebd1d20bf85" },
+  { title: "Color theory is key for impactful design", description: "The right colors help businesses communicate their character and connect with people.", image: "photo-1490750967868-88aa4486c946" },
+  { title: "A thoughtful approach to digital growth", description: "Clear goals and consistent execution turn digital strategy into lasting progress.", image: "photo-1556761175-b413da4baf72" },
+  { title: "Small details make a big difference", description: "Careful design decisions create smoother experiences across every touchpoint.", image: "photo-1497366216548-37526070297c" },
+  { title: "Building better teams for a better future", description: "Strong collaboration helps people do their best work and grow together.", image: "photo-1522071820081-009f0129c71c" },
 ];
 
 export const photo = (id: string, width = 1000) =>
