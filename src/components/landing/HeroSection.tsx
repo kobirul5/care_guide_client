@@ -20,15 +20,11 @@ export default function HeroSection() {
         </div>
 
         <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-[1.7fr_1fr]">
-          <div className="relative min-h-[260px] overflow-hidden rounded-2xl bg-neutral-300 sm:min-h-[360px]">
-            <img src={photo("photo-1521737711867-e3b97375f902", 1300)} alt="Care Guide team collaborating with a client" className="absolute inset-0 size-full object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/25 to-transparent" />
+          <div className="relative aspect-[780/460] overflow-hidden rounded-2xl bg-neutral-300">
+            <img src="/home/hero/Large%20Image.png" alt="Care Guide team collaborating with a client" className="absolute inset-0 size-full object-cover" />
           </div>
-          <div className="relative min-h-[260px] overflow-hidden rounded-2xl bg-neutral-300 sm:min-h-[360px]">
-            <img src={photo("photo-1556761175-b413da4baf72", 900)} alt="Business team planning together" className="absolute inset-0 size-full object-cover" />
-            <div className="absolute inset-x-4 bottom-4 rounded-xl border border-white/50 bg-white/80 p-4 backdrop-blur-md sm:inset-x-6 sm:bottom-6">
-              <p className="text-2xl font-semibold tracking-tight text-[#172033]">+95%</p><p className="mt-1 text-xs leading-4 text-neutral-600">Client retention rate<br />Long-term clients</p>
-            </div>
+          <div className="relative aspect-[430/460] overflow-hidden rounded-2xl bg-neutral-300">
+            <img src="/home/hero/Stat%20and%20Image%20Container.png" alt="Care Guide team planning with a client; 95 percent client retention rate" className="absolute inset-0 size-full object-cover" />
           </div>
         </div>
 
