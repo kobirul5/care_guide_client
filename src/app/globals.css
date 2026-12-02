@@ -45,19 +45,19 @@
     z-index: 1;
     top: 0;
     bottom: 0;
-    width: clamp(2.5rem, 10vw, 8rem);
+    width: clamp(5rem, 22vw, 20rem);
     content: "";
     pointer-events: none;
   }
 
   .team-marquee::before {
     left: 0;
-    background: linear-gradient(to right, #050b1d, rgb(5 11 29 / 72%) 38%, transparent);
+    background: linear-gradient(to right, #050b1d, rgb(5 11 29 / 72%) 48%, transparent);
   }
 
   .team-marquee::after {
     right: 0;
-    background: linear-gradient(to left, #050b1d, rgb(5 11 29 / 72%) 38%, transparent);
+    background: linear-gradient(to left, #050b1d, rgb(5 11 29 / 72%) 48%, transparent);
   }
 
   .team-track {
