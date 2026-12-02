@@ -41,7 +41,9 @@ export default function ServicesSection() {
         cards.forEach((card, index) => {
           const stickyTop = Number.parseFloat(getComputedStyle(card).top);
           if (card.getBoundingClientRect().top <= stickyTop + 1) {
-            nextActiveIndex = index;
+            // Highlight the next card as the current one reaches its sticky point,
+            // so the card coming up from below gets the color first.
+            nextActiveIndex = Math.min(index + 1, cards.length - 1);
           }
         });
 
