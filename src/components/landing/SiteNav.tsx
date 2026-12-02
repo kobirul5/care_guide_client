@@ -13,7 +13,7 @@ const links = [
 export default function SiteNav() {
   const [open, setOpen] = useState(false);
   return (
-    <header className="absolute inset-x-0 top-0 z-50 px-4 pt-4 sm:px-8 sm:pt-6">
+    <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-8 sm:pt-6">
       <nav className="mx-auto flex max-w-6xl items-center justify-between rounded-full border border-white/70 bg-white/90 px-4 py-2.5 shadow-[0_12px_40px_rgba(20,28,42,.06)] backdrop-blur-xl sm:px-6">
         <Link href="#home" className="flex items-center gap-2 font-semibold tracking-tight text-[#172033]">
           <Image src="/logo/logo.png" alt="" width={36} height={36} className="size-8 object-contain" />
