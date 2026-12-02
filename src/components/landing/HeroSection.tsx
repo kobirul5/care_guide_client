@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { ArrowUpRight, Star } from "lucide-react";
+import Image from "next/image";
 import { photo } from "./content";
 
 export default function HeroSection() {
@@ -21,10 +22,10 @@ export default function HeroSection() {
 
         <div className="mt-12 grid gap-4 md:mt-16 md:grid-cols-[1.7fr_1fr]">
           <div className="relative aspect-[780/460] overflow-hidden rounded-2xl bg-neutral-300">
-            <img src="/home/hero/Large%20Image.png" alt="Care Guide team collaborating with a client" className="absolute inset-0 size-full object-cover" />
+            <Image src="/home/hero/Large%20Image.png" alt="Care Guide team collaborating with a client" fill sizes="(max-width: 768px) 100vw, 62vw" className="object-cover" />
           </div>
           <div className="relative aspect-[430/460] overflow-hidden rounded-2xl bg-neutral-300">
-            <img src="/home/hero/Stat%20and%20Image%20Container.png" alt="Care Guide team planning with a client; 95 percent client retention rate" className="absolute inset-0 size-full object-cover" />
+            <Image src="/home/hero/Stat%20and%20Image%20Container.png" alt="Care Guide team planning with a client; 95 percent client retention rate" fill sizes="(max-width: 768px) 100vw, 38vw" className="object-cover" />
           </div>
         </div>
 

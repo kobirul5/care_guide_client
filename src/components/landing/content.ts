@@ -1,10 +1,10 @@
 export const projectItems = [
-  { title: "Nexa — a smarter way to move", type: "Digital product · 2025", image: "photo-1558618666-fcd25c85cd64" },
-  { title: "Kinetica — motion with meaning", type: "Brand & digital · 2025", image: "photo-1550745165-9bc0b252726f" },
-  { title: "Redefine your everyday", type: "Campaign · 2024", image: "photo-1498050108023-c5249f4df085" },
-  { title: "A more human kind of banking", type: "Digital product · 2024", image: "photo-1460925895917-afdab827c52f" },
-  { title: "Work that works for everyone", type: "Web experience · 2024", image: "photo-1497366754035-f200968a6e72" },
-  { title: "Ideas made to move you", type: "Creative direction · 2024", image: "photo-1558655146-d09347e92766" },
+  { title: "Nexa — a smarter way to move", type: "Digital product · 2025", image: "/home/projects/1.png" },
+  { title: "Kinetica — motion with meaning", type: "Brand & digital · 2025", image: "/home/projects/2.png" },
+  { title: "Redefine your everyday", type: "Campaign · 2024", image: "/home/projects/3.png" },
+  { title: "A more human kind of banking", type: "Digital product · 2024", image: "/home/projects/4.png" },
+  { title: "Work that works for everyone", type: "Web experience · 2024", image: "/home/projects/5.png" },
+  { title: "Ideas made to move you", type: "Creative direction · 2024", image: "/home/projects/6.png" },
 ];
 
 export const services = [

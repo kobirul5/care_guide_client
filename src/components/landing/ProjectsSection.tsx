@@ -1,7 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 import SectionHeading from "./SectionHeading";
-import { photo, projectItems } from "./content";
+import { projectItems } from "./content";
 
 export default function ProjectsSection() {
   return (
@@ -11,10 +12,12 @@ export default function ProjectsSection() {
         <div className="grid gap-x-6 gap-y-9 sm:grid-cols-2 lg:grid-cols-3">
           {projectItems.map((project) => <Link href="/coming-soon" key={project.title} className="group">
             <div className="relative aspect-[1.35/1] overflow-hidden rounded-lg border border-white/15 bg-white/10 p-2.5 transition group-hover:border-[#ff4b1f]">
-              <div className="size-full overflow-hidden rounded-md bg-[#e7e8ea]">
-                <img
-                  src={photo(project.image, 900)}
-                  alt=""
+              <div className="relative size-full overflow-hidden rounded-md bg-[#e7e8ea]">
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  fill
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                   className="size-full object-cover transition-[transform,filter] duration-500 ease-out group-hover:scale-105 group-hover:blur-[2px] group-focus-visible:scale-105 group-focus-visible:blur-[2px] group-active:scale-105 group-active:blur-[2px]"
                 />
               </div>
