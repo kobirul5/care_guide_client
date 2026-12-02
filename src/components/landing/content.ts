@@ -79,37 +79,37 @@ export const journalItems = [
     title: "Essential principles for effective UX design",
     description:
       "One fundamental organizational principle that everyone should embrace is clarity in communication.",
-    image: "photo-1521737711867-e3b97375f902",
+    image: "/home/journal/1.png",
   },
   {
     title: "What space is vital in design aesthetics?",
     description:
       "Thoughtful use of space gives every idea room to feel clear, useful, and balanced.",
-    image: "photo-1494438639946-1ebd1d20bf85",
+    image: "/home/journal/2.png",
   },
   {
     title: "Color theory is key for impactful design",
     description:
       "The right colors help businesses communicate their character and connect with people.",
-    image: "photo-1490750967868-88aa4486c946",
+    image: "/home/journal/3.png",
   },
   {
     title: "A thoughtful approach to digital growth",
     description:
       "Clear goals and consistent execution turn digital strategy into lasting progress.",
-    image: "photo-1556761175-b413da4baf72",
+    image: "/home/journal/4.png",
   },
   {
     title: "Small details make a big difference",
     description:
       "Careful design decisions create smoother experiences across every touchpoint.",
-    image: "photo-1497366216548-37526070297c",
+    image: "/home/journal/5.png",
   },
   {
     title: "Building better teams for a better future",
     description:
       "Strong collaboration helps people do their best work and grow together.",
-    image: "photo-1522071820081-009f0129c71c",
+    image: "/home/journal/6.png",
   },
 ];
 

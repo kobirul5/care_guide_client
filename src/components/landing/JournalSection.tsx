@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowUpRight } from "lucide-react";
 import SectionHeading from "./SectionHeading";
-import { journalItems, photo } from "./content";
+import { journalItems } from "./content";
 
 export default function JournalSection() {
   return (
@@ -28,7 +28,7 @@ export default function JournalSection() {
             <article key={item.title}>
               <div className="relative aspect-[1.45/1] overflow-hidden rounded-2xl bg-neutral-200">
                 <Image
-                  src={photo(item.image, 800)}
+                  src={item.image}
                   alt={item.title}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
