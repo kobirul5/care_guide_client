@@ -34,6 +34,29 @@
     animation: testimonials-to-left 40s linear infinite;
   }
 
+  .team-marquee {
+    overflow: hidden;
+  }
+
+  .team-track {
+    display: flex;
+    width: max-content;
+    will-change: transform;
+    animation: team-marquee-left 42s linear infinite;
+  }
+
+  .team-card-group {
+    display: flex;
+    flex: none;
+    gap: clamp(0.75rem, 1.5vw, 1.25rem);
+    padding-right: clamp(0.75rem, 1.5vw, 1.25rem);
+  }
+
+  @keyframes team-marquee-left {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
   @keyframes testimonials-to-right {
     from { transform: translateX(-50%); }
     to { transform: translateX(0); }
@@ -45,6 +68,14 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
+    .team-track {
+      animation: none;
+    }
+
+    .team-card-group[aria-hidden="true"] {
+      display: none;
+    }
+
     .testimonials-track--right,
     .testimonials-track--left {
       animation: none;
