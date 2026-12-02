@@ -35,7 +35,29 @@
   }
 
   .team-marquee {
+    position: relative;
     overflow: hidden;
+  }
+
+  .team-marquee::before,
+  .team-marquee::after {
+    position: absolute;
+    z-index: 1;
+    top: 0;
+    bottom: 0;
+    width: clamp(2.5rem, 10vw, 8rem);
+    content: "";
+    pointer-events: none;
+  }
+
+  .team-marquee::before {
+    left: 0;
+    background: linear-gradient(to right, #050b1d, rgb(5 11 29 / 72%) 38%, transparent);
+  }
+
+  .team-marquee::after {
+    right: 0;
+    background: linear-gradient(to left, #050b1d, rgb(5 11 29 / 72%) 38%, transparent);
   }
 
   .team-track {
