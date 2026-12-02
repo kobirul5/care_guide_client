@@ -43,6 +43,7 @@
     width: max-content;
     will-change: transform;
     animation: team-marquee-left 42s linear infinite;
+    animation-direction: normal;
   }
 
   .team-card-group {
@@ -68,14 +69,6 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .team-track {
-      animation: none;
-    }
-
-    .team-card-group[aria-hidden="true"] {
-      display: none;
-    }
-
     .testimonials-track--right,
     .testimonials-track--left {
       animation: none;
