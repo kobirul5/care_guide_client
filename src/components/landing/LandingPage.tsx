@@ -15,5 +15,25 @@ import ContactSection from "./ContactSection";
 import SiteFooter from "./SiteFooter";
 
 export default function LandingPage() {
-  return <div className="landing-page"><SiteNav /><main><HeroSection /><AboutSection /><ProjectsSection /><ServicesSection /><ApproachSection /><RecognitionSection /><FounderSection /><CultureSection /><TeamSection /><TestimonialsSection /><FaqSection /><JournalSection /><ContactSection /></main><SiteFooter /></div>;
+  return (
+    <div className="landing-page">
+      <SiteNav />
+      <main>
+        <HeroSection />
+        <AboutSection />
+        <ProjectsSection />
+        <ServicesSection />
+        <ApproachSection />
+        <RecognitionSection />
+        <FounderSection />
+        <CultureSection />
+        <TeamSection />
+        <TestimonialsSection />
+        <FaqSection />
+        <JournalSection />
+        <ContactSection />
+      </main>
+      <SiteFooter />
+    </div>
+  );
 }
