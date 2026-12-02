@@ -1,4 +1,3 @@
-import { photo } from "./content";
 import Image from "next/image";
 
 export default function FounderSection() {
@@ -29,7 +28,7 @@ export default function FounderSection() {
               </p>
               <div className="mt-4 flex items-center gap-3">
                 <Image
-                  src={photo("photo-1580489944761-15a19d654956", 80)}
+                  src="/home/guide.png"
                   alt="Nusrat Shova"
                   width={80}
                   height={80}

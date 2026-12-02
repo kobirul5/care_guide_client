@@ -2,7 +2,6 @@ import { ArrowUpRight, Check } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
 import SectionHeading from "./SectionHeading";
-import { photo } from "./content";
 
 export default function AboutSection() {
   return (
@@ -52,8 +51,8 @@ export default function AboutSection() {
             </div>
           </div>
           <Image
-            src={photo("photo-1521737604893-d14cc237f11d", 900)}
-            alt="Care Guide colleagues working together"
+            src="/about/about.png"
+            alt="Colleagues collaborating on a laptop"
             width={900}
             height={600}
             sizes="(max-width: 1024px) 100vw, 35vw"
