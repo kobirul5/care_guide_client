@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Not Found",
-  description: "The requested page could not be found.",
+  title: "Care Guide — Business Support & Digital Technology",
+  description: "Back-office support, technology, and digital solutions for growing businesses in Bangladesh.",
   icons: {
     icon: "/favicon.ico",
     apple: "/favicon.png",
