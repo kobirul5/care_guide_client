@@ -105,6 +105,53 @@
   .story-photo-9 { left: 3%; top: 43%; width: 12%; height: 23%; }
   .story-photo-10 { right: 3%; top: 43%; width: 12%; height: 24%; }
 
+  .approach-editorial {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    min-height: 440px;
+  }
+
+  .approach-column {
+    min-width: 0;
+    border-left: 1px solid #c9cbd0;
+    padding-inline: 0.75rem;
+  }
+
+  .approach-title {
+    width: 300%;
+  }
+
+  .approach-landscape {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 0.9;
+    margin-top: 1.25rem;
+  }
+
+  .approach-step {
+    margin-top: 104px;
+  }
+
+  .approach-column-3 .approach-step { margin-top: 164px; }
+  .approach-column-4 .approach-step { margin-top: 216px; }
+
+  .approach-description {
+    width: 200%;
+    margin-top: 16px;
+    transform: translateX(-50%);
+  }
+
+  .approach-column-5 .approach-step { margin-top: 214px; }
+
+  .approach-reel {
+    position: relative;
+    width: min(calc(100% - 20px), 1200px);
+    aspect-ratio: 5 / 3;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 0.75rem;
+  }
+
   @keyframes team-marquee-left {
     from { transform: translateX(0); }
     to { transform: translateX(-50%); }
@@ -132,6 +179,40 @@
   }
 
   @media (max-width: 767px) {
+    .approach-section {
+      padding-bottom: 2.5rem;
+    }
+
+    .approach-editorial {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+      min-height: auto;
+    }
+
+    .approach-column { padding-left: 1rem; }
+    .approach-title { width: 100%; }
+    .approach-title h2 { width: 100%; }
+
+    .approach-landscape {
+      width: min(100%, 280px);
+      aspect-ratio: 1.5;
+      margin-top: 1.5rem;
+    }
+
+    .approach-step,
+    .approach-column-3 .approach-step,
+    .approach-column-4 .approach-step,
+    .approach-column-5 .approach-step {
+      margin-top: 0;
+    }
+
+    .approach-description { width: 100%; margin-top: 0; transform: none; }
+
+    .approach-reel {
+      aspect-ratio: 4 / 3;
+      margin-top: 2rem;
+    }
+
     .story-section {
       min-height: 700px;
     }
@@ -151,7 +232,38 @@
     .story-photo-10 { right: 5%; top: auto; bottom: 3%; width: 23%; height: 96px; }
   }
 
+  @media (min-width: 640px) and (max-width: 767px) {
+    .approach-section {
+      padding-bottom: 0;
+    }
+
+    .approach-editorial {
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 0;
+      min-height: 440px;
+    }
+
+    .approach-column { padding-inline: 0.55rem; }
+    .approach-title { width: 300%; }
+    .approach-title h2 { width: 100%; }
+    .approach-landscape { width: 100%; aspect-ratio: 0.9; margin-top: 2.5rem; }
+    .approach-step { margin-top: 104px; }
+    .approach-column-3 .approach-step { margin-top: 164px; }
+    .approach-column-4 .approach-step { margin-top: 216px; }
+    .approach-description { width: 200%; margin-top: 16px; transform: translateX(-50%); }
+    .approach-column-5 .approach-step { margin-top: 214px; }
+    .approach-reel { aspect-ratio: 5 / 3; margin-top: 0; }
+  }
+
   @media (min-width: 768px) and (max-width: 1023px) {
+    .approach-editorial { min-height: 460px; }
+    .approach-column { padding-inline: 0.55rem; }
+    .approach-step { margin-top: 116px; }
+    .approach-column-3 .approach-step { margin-top: 168px; }
+    .approach-column-4 .approach-step { margin-top: 220px; }
+    .approach-description { margin-top: 56px; }
+    .approach-column-5 .approach-step { margin-top: 218px; }
+
     .story-section {
       min-height: 720px;
     }
